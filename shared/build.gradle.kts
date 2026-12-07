@@ -70,6 +70,11 @@ kotlin {
     }
 }
 
+compose.resources {
+    // Keep the Res package stable; it would otherwise be derived from rootProject.name.
+    packageOfResClass = "mealmatch.shared.generated.resources"
+}
+
 dependencies {
     androidRuntimeClasspath(libs.compose.uiTooling)
 }

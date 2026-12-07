@@ -1,4 +1,4 @@
-rootProject.name = "MealMatch"
+rootProject.name = "meal-match"
 
 pluginManagement {
     repositories {
