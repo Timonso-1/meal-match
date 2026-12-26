@@ -14,10 +14,10 @@ composeMultiplatform = "1.13.0"
 junit = "4.13.2"
 kotlin = "2.5.0"
 material3 = "1.13.0"
-springBoot = "4.2.0"
+springBoot = "4.2.1"
 springDependencyManagement = "1.1.7"
 junitJupiter = "6.1.3"
-ktor = "3.6.2"
+ktor = "3.6.3"
 kotlinxSerialization = "1.13.0"
 
 [libraries]
